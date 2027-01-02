@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: ai
 name: Murmur
-version: "0.26.2"
+version: "0.27.0"
 tagline: A beautiful home for your Hermes agents
 description: >-
   Murmur is a calm, beautiful home for your Hermes agents. Open it on your phone or computer and just talk. Murmur comes with Hermes built in, so there's nothing else to install.
@@ -44,19 +44,16 @@ description: >-
 
   Call your agents to talk out loud, with voices on your Umbrel, on your ChatGPT plan, or from OpenAI or ElevenLabs. Calls need a secure connection, so Murmur reopens itself over https when you start. Reading replies aloud works everywhere.
 releaseNotes: >-
-  A reminder you ask your agent for in a chat is now set up right away. Before, it could wait for you to approve it, and if nobody did within five minutes, there was no reminder.
+  Without a graphics card, a model that runs on your Umbrel could take minutes to start its first reply, and almost 11 on an Intel N150. Now it gets ready by itself as soon as you set it up, and an empty chat says how long is left. After that, the first reply starts in seconds.
 
 
-  When your agent suggests a routine that reports back in the chat and its card runs out, the routine now stays in the chat with Set it up. Say yes later, from any of your devices, and it's set up just as if you'd answered in time.
+  When a model can't start, or its service isn't answering, the chat now says so, where it used to say "Thinking" for minutes. And when a reply fails, like when your account is out of credit, the chat and the notification tell you why, with a button to fix it.
 
 
-  Opening an agent's page no longer makes your chats stand still for a moment, with a reply stopping in the middle of its words.
+  When your agent asks to add an app of its own, or to change one it has, you can now say yes right in the chat. The card shows exactly what would run, or the address it would connect to. A key you type there never goes into the chat.
 
 
-  Removing a local model now frees all the space it took, often about 1 GB more than before, and Settings counts that in each model's size. What models you removed earlier had left behind is cleared too.
-
-
-  This update also brings smaller fixes.
+  This update also fixes long chats with a local model that hung on AMD graphics, and local models that could be damaged as they loaded on an Umbrel Pro. Where a graphics chip is too old for local models, they now run on the processor. It moves the built-in Hermes to 1.1.3, and brings security hardening and many smaller fixes too. If you use Murmur with the Hermes Agent app, update that app as well.
 developer: Umbrel
 website: https://umbrel.com
 dependencies: []
