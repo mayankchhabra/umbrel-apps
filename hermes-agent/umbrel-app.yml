@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: ai
 name: Hermes Agent
-version: "1.1.1-patch.3"
+version: "1.1.3"
 tagline: The AI agent that grows with you
 description: >-
   Hermes Agent is an AI agent that gets better the more you use it by creating its own skills, storing user preferences, and updating its memory.
@@ -47,48 +47,40 @@ path: ""
 defaultUsername: ""
 defaultPassword: ""
 releaseNotes: >-
-  Your agent can now fill in a saved card where a shop takes cards through Stripe, Shopify, PayPal and others like them. And a card you save in Murmur can be used on any website, where it used to work on one only. Your agent asks you each time before it fills the card in, and shows you the website it's for. For a card you've already saved, open it in Murmur's Passwords and turn on Use on any website.
+  Without a graphics card, a model that runs on your Umbrel needs minutes to read what every chat starts with, and new chats kept waiting for it, like after a restart. Hermes now keeps what it read, so they start answering in seconds. Only the very first chat still waits, and if you use Murmur, the model gets ready before it.
 
 
-  What your agent says after it has paid now stays whole. Before, parts of it could go missing, like the "12" in "Dinner is at 12:30". Your agents, chats and settings are as you left them.
+  Where your Umbrel's graphics chip is too old for local models, they now run on its processor, where none worked before. And when a model can't load at all, Hermes says so within seconds, and why. Before, you waited about five minutes.
 
 
-  A rare freeze is fixed, too: after a chat's first reply had failed, Hermes could stop answering in every chat until it was started again.
+  Long chats with a local model no longer hang on AMD graphics. On an Umbrel Pro, local models now load whole, where a small part of one could be damaged before. And deleting a local model also removes everything that was downloaded with it, often about 1 GB.
 
 
-  Models that run on your Umbrel itself can now use its graphics chip or card, if it has one. There's nothing to set up.
+  Using Murmur? Update it to 0.27.0 as well. Without that, what your routines come back with won't show up on its Home.
 
 
-  If you're updating from 1.1.1-patch.1 or earlier, there's more:
+  New in Hermes 1.1.2 and 1.1.3:
+    - Add a ready-made agent from Hermes Market, like one that researches a question or recaps a meeting. There are 13, and their routines start paused.
+    - Set up a routine by describing what should happen and when.
+    - Keep favorites and collections in your Library.
+    - When Hermes asks before it changes a protected file, it shows you the exact change.
+    - Long chats, and switching between chats, are faster.
+    - If your agents understand voice messages with OpenAI, they keep doing so after OpenAI retires its current model in February.
+    - Security hardening and the latest updates.
 
 
-  Hermes's own apps for your phone and your computer now connect when "Require Umbrel login" is on, and so does Murmur on another computer. To connect Hermes's desktop app, open Settings, then Machines, choose "Remote machine" and enter http://umbrel.local:18790. Press "Sign in with umbrelOS", then "Save and reconnect". In the phone app, tap "Connect to a Self-Hosted Server" and enter the same address.
+  If you're updating from 1.1.1-patch.2 or earlier, there's more:
 
 
-  After the update, apps that connect to Hermes Agent's address sign in once more, and then every 30 days. If Hermes is open in a browser, press "Sign in with umbrelOS" there once.
+  Your agent can fill in a saved card on any website, and asks you each time. For a card you've already saved, open it in Murmur's Passwords and turn on Use on any website. Models that run on your Umbrel can use its graphics chip or card, if it has one.
+
+
+  If you're updating from 1.1.1-patch.1 or earlier, Hermes's own apps for your phone and your computer now connect when "Require Umbrel login" is on, and so does Murmur on another computer. To connect Hermes's desktop app, open Settings, then Machines, choose "Remote machine" and enter http://umbrel.local:18790. Press "Sign in with umbrelOS", then "Save and reconnect". In the phone app, tap "Connect to a Self-Hosted Server" and enter the same address. Apps and browsers that connect to Hermes Agent's address sign in once more after the update, and then every 30 days.
 
 
   Lost a device, or stopped sharing Hermes Agent with someone? In umbrelOS 2, turn "Require Umbrel login" off in the app's settings, wait ten seconds and turn it on again. That signs everyone out at once.
 
 
-  If your agents speak with an OpenAI voice, they keep talking after OpenAI retires its current voices on 6 January 2027. Searching the web also no longer gives them links they can't open.
-
-
-  If you're updating from 1.1.1 or earlier, Hermes Agent opens again instead of showing a "Token-gated dashboard" page.
-
-
-  New in Hermes 1.1.1:
-    - Hermes can suggest reminders and routines, and sets one up only when you say so.
-    - Long chats are summarized in the background, so there's less waiting.
-    - Work carries on after your internet connection drops and comes back.
-    - Decide what each agent may do on its own, what it asks about first, and what it never does.
-    - Make videos from your own photos, clips, and audio.
-    - Security hardening and the latest updates.
-
-
-  Using Murmur? Update it to 0.26.1 as well.
-
-
-  Full release notes can be found at https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1
+  Full release notes can be found at https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3
 submitter: Umbrel
 submission: https://github.com/getumbrel/umbrel-apps/pull/5376

@@ -13,7 +13,7 @@ services:
 
   # Hermes's Webapp and messaging gateway, supervised by upstream s6.
   web:
-    image: ghcr.io/getumbrel/hermes-agent-umbrel:v1.1.1-6@sha256:6955a9d50d142bc701a26720b697cbc8e841cee352229f9bc992580de682cd44
+    image: ghcr.io/getumbrel/hermes-agent-umbrel:v1.1.3-1@sha256:8d64f2df939af871309be56de20c9b9d7e5644491c7f669d11f2e62794fa2f7a
     restart: on-failure
     stop_grace_period: 1m
     volumes:
